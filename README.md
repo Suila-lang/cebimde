@@ -2,11 +2,15 @@
 
 Basit, Türkçe bir kişisel harcama defteri. Harcamalarını kategori ve aya göre takip et; verilerin yalnızca kendi tarayıcında saklansın.
 
+## Canlı uygulama
+
+[**Cebimde’yi tarayıcıda aç**](https://suila-lang.github.io/cebimde/)
+
 ## Kullanım
 
-`index.html` dosyasını güncel bir tarayıcıda aç. Açıklama, tutar, kategori ve tarih girerek harcama ekle. Ay seçicisinden önceki ayları görüntüleyebilir; tek bir kaydı veya seçili ayın tüm kayıtlarını silebilirsin.
+Yukarıdaki canlı uygulama bağlantısına tıkla; kurulum gerekmez. Yerel kopyayı kullanmak için `index.html` dosyasını tarayıcıda aç. Açıklama, tutar, kategori ve tarih girerek harcama ekle. Ay seçicisinden önceki ayları görüntüleyebilir; tek bir kaydı veya seçili ayın tüm kayıtlarını silebilirsin.
 
-Kurulum, hesap, sunucu veya API anahtarı gerekmez. Veriler tarayıcının `localStorage` alanında tutulur. Tarayıcı verilerini temizlersen kayıtlar da silinir.
+Kurulum, hesap, sunucu veya API anahtarı gerekmez. Veriler kullandığın tarayıcının `localStorage` alanında tutulur. Tarayıcı verilerini temizlersen kayıtlar da silinir.
 
 ## Özellikler
 
